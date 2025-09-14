@@ -1,0 +1,140 @@
+.heading {
+    display: flex;
+    justify-content: center;
+}
+h1 {
+    font-family: "Lilita One", sans-serif;
+    font-weight: 700;
+    font-size: 60px;
+    color: #451952;
+}
+h1:hover {
+    text-transform: uppercase;
+}
+body {
+    background-color: #EEEEEE;
+}
+.one {
+    background-image: url(HSW.jpeg)
+}
+.two {
+    background-image: url(CTB_1.jpg);
+}
+.three {
+    background-image: url(BMU.jpg);
+}
+.four {
+    background-image: url(Snatch.jpeg);
+}
+.item {
+    height: 85vh;
+    background-size: cover;
+    background-position: center;
+    font-family: "Karla", sans-serif;
+    flex: 1;
+    position: relative;
+    margin: 5px;
+}
+.container {
+    display: flex;
+}
+h4, .skill, .time {
+    position: absolute;
+    color: #567189 ;
+    font-weight: bold;
+    background-color: #ECF9FF;
+    left: 40px;
+    opacity: 0;
+}
+h4 {
+    top: 15px;
+}
+.skill {
+    top: 100px;
+}
+.time {
+    bottom: 50px;
+}
+.selected {
+    flex:4;
+}
+.selected h4 {
+    color: #13005A;
+    font-size: 40px;
+    background-color: white;
+    font-family: "Lilita One", sans-serif;
+    border-radius: 10px;
+    border-style: inherit;
+    padding-left: 5px;
+    padding-right: 5px;
+    transition: all 1s ease-in;
+    opacity: 1;
+}
+.selected .skill {
+    color: #13005A;
+    font-size: 15px;
+    background-color: white;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 100;
+    border-radius: 10px;
+    border-style: inherit;
+    padding:5px;
+    margin-top: 25px;
+    transition: all 1s ease-in;
+    opacity: 1;
+}
+.selected .time {
+    color: #13005A;
+    font-size: 25px;
+    background-color: white;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 100;
+    border-radius: 10px;
+    border-style: inherit;
+    padding:5px;
+    transition: all 1s ease-in;
+    opacity: 1;
+}
+
+.text-input {
+    background-color: #EEEEEE;
+    font-family: "Karla", sans-serif;
+    font-size: 15px;
+    padding: 7px 15px;
+    border: none;
+    padding: 10px;
+    margin: 7px;
+    
+}
+
+label {
+    font-family: "Karla", sans-serif;
+    font-size: 18px;
+    color: #116A7B;
+}
+.btn {
+    margin: 10px 0px 15px;
+    background-color: #ECF9FF;
+    padding: 7px 15px 7px 15px;
+    border-style: groove;
+    border-color: #ECF9FF;
+    border-radius: 10px;
+    font-family: "Karla", sans-serif;
+    font-size: medium;
+}
+.btn:hover {
+    background-color: #116A7B;
+    font-size: large;
+    color: wheat;
+    font-weight: bolder;
+    padding: 10px 30px 10px 30px;
+}
+#email {
+    margin-left: 25px;
+}
+
+
+
+
+
+
